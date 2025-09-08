@@ -1,0 +1,25 @@
+{
+  "name": "pingo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "electron": "cross-env NODE_ENV=development electron .",
+    "dev": "concurrently \"npm run watch\" \"npm run electron\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^24.3.1",
+    "concurrently": "^9.2.1",
+    "cross-env": "^10.0.0",
+    "electron": "^38.0.0",
+    "electron-reload": "^2.0.0-alpha.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}
